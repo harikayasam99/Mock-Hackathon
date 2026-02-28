@@ -2,8 +2,41 @@
     {
         "id": "e9dee85d-067a-4f3c-a89b-94bb917cee1c",
         "message": "Severe earthquake in Delhi",
+        "location": "Delhi",
         "risk_level": "High Risk",
         "status": "Active",
         "timestamp": "2026-02-28 12:27:23"
+    },
+    {
+        "id": "aa5369a3-ced4-4cbf-9a38-23c02800dc42",
+        "message": "Storm",
+        "location": "Kerala",
+        "risk_level": "Medium Risk",
+        "status": "Active",
+        "timestamp": "2026-02-28 14:22:57"
+    },
+    {
+        "id": "87045629-3439-42e8-b271-e62acb7f6cd5",
+        "message": "Heavy",
+        "location": "Hyderabad",
+        "risk_level": "Low Risk",
+        "status": "Active",
+        "timestamp": "2026-02-28 14:25:17"
+    },
+    {
+        "id": "6441a36d-3822-4bcf-8df1-cf2e113b45ca",
+        "message": "Heavy",
+        "location": "Banglore",
+        "risk_level": "Low Risk",
+        "status": "Active",
+        "timestamp": "2026-02-28 14:25:52"
+    },
+    {
+        "id": "727b221f-adc2-487f-a929-044af1e0a56a",
+        "message": "Heavy",
+        "location": "Banglore",
+        "risk_level": "Low Risk",
+        "status": "Active",
+        "timestamp": "2026-02-28 14:25:55"
     }
 ]
