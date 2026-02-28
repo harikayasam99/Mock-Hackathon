@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disaster Alert</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- 🔥 Leaflet Map CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <!-- 🔥 Leaflet Map JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<header class="main-header">
+    <h1>🚨 National Disaster Alert Portal</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Dashboard</a>
+        <a href="#">Alerts</a>
+        <a href="#">About</a>
+    </nav>
+</header>
+<body>
+
+<div class="container">
+    <h1>🚨 Disaster Alert & Emergency Response</h1>
+
+    <div class="card">
+        <textarea id="message" placeholder="Enter alert message..."></textarea>
+        <button onclick="createAlert()">Submit Alert</button>
+    </div>
+
+    <div id="result"></div>
+<input 
+    type="text" 
+    id="searchInput" 
+    placeholder="🔍 Search alerts..." 
+    onkeyup="searchAlerts()" 
+    class="search-bar"
+/>
+<div class="stats-container">
+    <div class="stat-box total">
+        <h3>Total Alerts</h3>
+        <p id="totalCount">0</p>
+    </div>
+
+    <div class="stat-box high-stat">
+        <h3>High Risk</h3>
+        <p id="highCount">0</p>
+    </div>
+
+    <div class="stat-box medium-stat">
+        <h3>Medium Risk</h3>
+        <p id="mediumCount">0</p>
+    </div>
+
+    <div class="stat-box low-stat">
+        <h3>Low Risk</h3>
+        <p id="lowCount">0</p>
+    </div>
+</div>
+<!-- 🔥 Live Map Section -->
+<h2>🗺 Live Disaster Map</h2>
+<div id="map" style="height: 400px; margin-bottom: 20px;"></div>
+
+<h2>📋 Alert Dashboard</h2>
+    <h2>📋 Alert Dashboard</h2>
+    <div id="alerts"></div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
+<div class="main-container">
+    <div class="left-panel">
+        <div id="map"></div>
+    </div>
+
+    <div class="right-panel">
+        <h2>📋 Alert List</h2>
+        <div id="alerts"></div>
+    </div>
+</div>
